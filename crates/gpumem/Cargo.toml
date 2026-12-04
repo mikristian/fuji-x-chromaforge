@@ -23,7 +23,7 @@ ash = { version = "0.38", default-features = false }
 
 [target.'cfg(windows)'.dependencies]
 wgpu-hal = { version = "30", default-features = false, features = ["vulkan", "dx12"] }
-windows = { version = "0.62", default-features = false, features = ["Win32_Graphics_Dxgi"] }
+windows = { version = "0.101", default-features = false, features = ["Win32_Graphics_Dxgi"] }
 
 [target.'cfg(target_vendor = "apple")'.dependencies]
 wgpu-hal = { version = "30", default-features = false, features = ["metal"] }
