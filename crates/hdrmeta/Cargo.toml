@@ -20,5 +20,5 @@ wgpu = { workspace = true }
 # The metadata matters only where a Vulkan swapchain reaches a compositor that reads it
 # (Wayland: Mesa turns it into wp_color_management_v1 mastering luminance / max-CLL).
 [target.'cfg(all(unix, not(target_vendor = "apple"), not(target_arch = "wasm32")))'.dependencies]
-wgpu-hal = { version = "30", default-features = false, features = ["vulkan"] }
+wgpu-hal = { version = "31", default-features = false, features = ["vulkan"] }
 ash = { version = "0.38", default-features = false }
