@@ -15,4 +15,4 @@ dbg_macro = "warn"
 todo = "warn"
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_System_ApplicationInstallationAndServicing"] } # MIT OR Apache-2.0
+windows-sys = { version = "0.101", features = ["Win32_System_ApplicationInstallationAndServicing"] } # MIT OR Apache-2.0
