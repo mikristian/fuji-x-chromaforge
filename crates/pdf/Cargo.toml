@@ -10,13 +10,13 @@ workspace = true
 
 [dependencies]
 lcc-text = { workspace = true }
-pdf-writer = "0.15"
+pdf-writer = "0.16"
 subsetter = { version = "0.2", default-features = false }
-skrifa = "0.44"
+skrifa = "0.50"
 miniz_oxide = { workspace = true }
 
 [dev-dependencies]
 lcc-fuzzkit = { workspace = true }
 lcc-testkit = { workspace = true }
-lopdf = { version = "0.45", default-features = false }
-hayro = { version = "0.8", default-features = false }
+lopdf = { version = "0.48", default-features = false }
+hayro = { version = "0.10", default-features = false }

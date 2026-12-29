@@ -15,7 +15,7 @@ dbg_macro = "warn"
 todo = "warn"
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Graphics_Printing", "Win32_Storage_Xps"] } # MIT OR Apache-2.0
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Graphics_Printing", "Win32_Storage_Xps"] } # MIT OR Apache-2.0
 
 [dev-dependencies]
 lcc-testkit = { workspace = true }
